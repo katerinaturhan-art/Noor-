@@ -1,0 +1,6 @@
+{
+  "name": "Noor",
+  "description": "Пространство поклонения, зикра, времени намаза и заботы о женском цикле для мусульманок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Noor</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_prayer">Prayer</string>
+    <string name="nav_dhikr">Dhikr</string>
+    <string name="nav_library">Read</string>
+    <string name="nav_cycle">Cycle</string>
+    <string name="reminder_channel_name">Prayer Reminders</string>
+    <string name="reminder_channel_desc">Notifications for the five daily prayer times</string>
+    <string name="notif_prayer_title">Prayer time: %1$s</string>
+    <string name="notif_prayer_body">It is time for %1$s (%2$s). May Allah accept your prayer.</string>
+</resources>

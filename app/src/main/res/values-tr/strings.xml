@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Noor</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_prayer">Namaz</string>
+    <string name="nav_dhikr">Zikir</string>
+    <string name="nav_library">Okuma</string>
+    <string name="nav_cycle">Döngü</string>
+    <string name="reminder_channel_name">Namaz Hatırlatıcıları</string>
+    <string name="reminder_channel_desc">Günlük beş vakit namaz için bildirimler</string>
+    <string name="notif_prayer_title">Namaz vakti: %1$s</string>
+    <string name="notif_prayer_body">%1$s (%2$s) vakti girdi. Allah namazınızı kabul etsin.</string>
+</resources>

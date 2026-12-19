@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Noor</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_prayer">Намаз</string>
+    <string name="nav_dhikr">Зикр</string>
+    <string name="nav_library">Чтение</string>
+    <string name="nav_cycle">Цикл</string>
+    <string name="reminder_channel_name">Напоминания о намазе</string>
+    <string name="reminder_channel_desc">Уведомления о наступлении времени пяти ежедневных намазов</string>
+    <string name="notif_prayer_title">Время намаза: %1$s</string>
+    <string name="notif_prayer_body">Наступило время молитвы %1$s (%2$s). Пусть Всевышний примет ваш намаз.</string>
+    <string name="cd_home_hero">Андалусская арка на рассвете</string>
+    <string name="cd_dhikr_banner">Геометрический узор для зикра</string>
+    <string name="cd_cycle_banner">Ботаническая иллюстрация для женского календаря</string>
+    <string name="cd_favorite">В избранное</string>
+    <string name="cd_remove_favorite">Убрать из избранного</string>
+    <string name="cd_share">Поделиться</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_close">Закрыть</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="cd_location">Определить местоположение</string>
+    <string name="cd_reset_tasbih">Сбросить счётчик</string>
+    <string name="cd_qibla_compass">Компас Киблы</string>
+    <string name="cd_prev_month">Предыдущий месяц</string>
+    <string name="cd_next_month">Следующий месяц</string>
+    <string name="cd_decrease">Уменьшить</string>
+    <string name="cd_increase">Увеличить</string>
+    <string name="cd_search">Поиск</string>
+    <string name="cd_clear_search">Очистить поиск</string>
+</resources>
